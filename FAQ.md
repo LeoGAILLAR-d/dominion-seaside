@@ -1,0 +1,1 @@
+## Ici des explications éventuelles pour des cas particuliers
